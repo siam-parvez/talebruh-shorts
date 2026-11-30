@@ -1,4 +1,4 @@
-# What works on Tale Bruh (updated Monday 2026-11-23)
+# What works on Tale Bruh (updated Monday 2026-11-30; numbers from 2026-11-23 below)
 
 Data: YouTube Analytics, last 28 days to 2026-11-23, 27 Shorts in the report (Nov 21-22 Shorts not in it yet).
 
@@ -20,9 +20,21 @@ Data: YouTube Analytics, last 28 days to 2026-11-23, 27 Shorts in the report (No
 - Less: repeated "fell from a plane" survival stories (two in a row; spacing similar topics matters).
 - Avoid the 02:00Z slot unless the owner says otherwise.
 
+## Lane/style test: first Monday check (2026-11-30, 28-day report to 2026-11-29)
+- Lane-test Shorts so far (views / APV / likes): Poyais [money/paper] 1,070 / 89% / 19 likes / 2 subs;
+  Mary Celeste [mystery/stick] 543 / 115% / 6; avalanche [survive/paper] 393 / 85% / 3; Antwerp [money/stick]
+  200 / 90% / 2; Wow! signal [mystery/paper] only 2 views after 3 days (stalled: check it in Studio);
+  rip current [survive/stick] and Gardner [money/paper] not in the report yet.
+- By style: paper-atlas ~730 avg (2 Shorts with data) vs stick-story ~370 avg (2). By lane: money best single
+  Short (Poyais), mysteries get the highest APV (115%, rewatches) but fewer views; survive lowest so far.
+- Compared with the pre-test classic survival/record loops (Bagenholm 1,391, Gage 1,221, 33,000 ft 1,060 at 80-94%),
+  the lane test has NOT beaten the old format yet. Likes are still low (2-19) and shares are 0 on every loop Short
+  except Bagenholm (2).
+- Sample is tiny (1-2 Shorts per cell, under 7 days each). Keep the test to ~2026-12-06 as planned, then decide.
+  Leaning: paper-atlas over stick-story; money/scams and classic survival records over "would you survive?".
+
 ## Test running (owner decision 2026-11-22, until ~2026-12-06)
 - Topic lanes by publish day mod 3 (0 mysteries, 1 would-you-survive, 2 money/scams) and style by even/odd day
-  (stick-story vs paper-atlas). No lane-test Short has 7 days of data yet:
-  CU-uj2TLDLw [money/paper] publishes 2026-11-23, djo-iR9lMDQ [mystery/stick] 2026-11-24.
-- Compare on Monday 2026-11-30: views, APV, likes and shares per lane and per style. After 2 weeks keep the winners.
+  (stick-story vs paper-atlas).
+- Final comparison on Monday 2026-12-07: views, APV, likes and shares per lane and per style; keep the winners.
 - 3D styles cannot render in the cloud sandbox.
