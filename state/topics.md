@@ -5,8 +5,8 @@
 - [x] Mary Celeste (1872): a ship found sailing on its own, cargo intact, all 10 people gone, never found
 - [x] The Wow! signal (1977): a 72-second radio signal from space, never heard again
 - [x] Max Headroom hijack (1987, Chicago): someone took over two TV stations' broadcasts; never caught
-- [ ] Roanoke (1590): a whole colony vanished; the only clue was the word CROATOAN carved on a post
-- [ ] Voynich manuscript: a 600-year-old book in a writing nobody can read
+- [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): Roanoke (1590): a whole colony vanished; the only clue was the word CROATOAN carved on a post
+- [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): Voynich manuscript: a 600-year-old book in a writing nobody can read
 - [ ] Dyatlov Pass (1959): nine hikers cut their tent open from inside and fled into the snow (be respectful: they died; mention the 2021 avalanche study)
 
 ## Lane 1: Would you survive?
@@ -15,15 +15,15 @@
 - [ ] Fell through ice: the 1-10-1 rule for cold water (1 min to control breathing, 10 min of movement, 1 hour)
 - [ ] Quicksand: you can't actually sink all the way (Nature 2005 study); how to get out
 - [ ] Lightning outside: why you should not shelter under a tree (NOAA)
-- [ ] Lost at sea 438 days: Jose Salvador Alvarenga drifted across the Pacific (2012-14). Say "Al-vah-reng-ah"
+- [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): Lost at sea 438 days: Jose Salvador Alvarenga drifted across the Pacific (2012-14). Say "Al-vah-reng-ah"
 
 ## Lane 2: Money / scams / heists
 - [x] Gregor MacGregor sold land in a country that did not exist (Poyais, 1820s)
 - [x] Antwerp diamond heist (2003): vault with 10 layers of security, emptied over a weekend
 - [x] Gardner Museum heist (1990): about $500M of art stolen in 81 minutes, still missing, $10M reward
-- [ ] Mona Lisa stolen (1911): it only became the world's most famous painting after it vanished
-- [ ] 10,000 bitcoin for two pizzas (2010)
-- [ ] Pepsi points for a fighter jet (Leonard v. PepsiCo, 1996)
+- [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): Mona Lisa stolen (1911): it only became the world's most famous painting after it vanished
+- [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): 10,000 bitcoin for two pizzas (2010)
+- [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): Pepsi points for a fighter jet (Leonard v. PepsiCo, 1996)
 
 ## Classic survival / records (paper-atlas fallback when a lane is empty)
 
@@ -37,7 +37,7 @@
 - [x] skipped: invites copying a dangerous act (sleep deprivation; Guinness stopped accepting it for health reasons). Randy Gardner stayed awake for 11 days straight (1964 science-fair record)
 - [x] skipped: he was convicted of murdering his employer, so 'lucky survivor' framing would hide the victim. John Lee: they tried to hang him 3 times and the trapdoor failed every time (1885), so he lived
 - [x] Anna Bagenholm survived after her body cooled to 13.7 C under ice (1999)
-- [ ] Stanislav Petrov ignored a nuclear alarm and maybe saved the world (1983)
-- [ ] Charles Joughin, the Titanic's baker, survived hours in freezing water (legend: he had been drinking)
-- [ ] Ching Shih: a pirate queen who commanded tens of thousands of pirates and retired rich
-- [ ] The town that banned dying (Longyearbyen, Norway: bodies don't decompose in the permafrost)
+- [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): Stanislav Petrov ignored a nuclear alarm and maybe saved the world (1983)
+- [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): Charles Joughin, the Titanic's baker, survived hours in freezing water (legend: he had been drinking)
+- [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): Ching Shih: a pirate queen who commanded tens of thousands of pirates and retired rich
+- [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): The town that banned dying (Longyearbyen, Norway: bodies don't decompose in the permafrost)
