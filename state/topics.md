@@ -24,6 +24,11 @@
 - [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): Mona Lisa stolen (1911): it only became the world's most famous painting after it vanished
 - [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): 10,000 bitcoin for two pizzas (2010)
 - [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): Pepsi points for a fighter jet (Leonard v. PepsiCo, 1996)
+- [x] D.B. Cooper (1971): hijacked a jet for $200,000 and four parachutes, jumped out at night, never identified
+- [ ] Charles Ponzi (1920): promised 50% profit in 45 days; the scheme that got his name
+- [ ] Banco Central tunnel heist (Fortaleza, Brazil, 2005): thieves dug a tunnel from a fake landscaping shop
+- [ ] Great Brink's robbery (Boston, 1950): about $2.7M taken in minutes
+- [ ] Tulip mania (1637): single tulip bulbs said to sell for the price of a house (hedge: historians say it is exaggerated)
 
 ## Classic survival / records (paper-atlas fallback when a lane is empty)
 
