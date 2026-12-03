@@ -1,14 +1,15 @@
-# Published Shorts (views / APV % filled from Analytics; 2026-12-02 snapshot, last 28 days; a date without a time = 14:00 UTC)
+# Published Shorts (views / APV % filled from Analytics; 2026-12-03 snapshot, last 28 days; a date without a time = 14:00 UTC)
 
 | date | id | title | length | views | APV % |
 |---|---|---|---|---|---|
+| 2026-12-03 14:00 | -QrpVrCzpI0 | Nine Hikers Cut Their Tent Open From the Inside [mystery/paper] | 18 s | scheduled | - |
 | 2026-12-02 14:00 | VnIE1Pp2co8 | A Man Hijacked a Plane for $200,000, Then Jumped [money/stick] | 17 s | scheduled | - |
 | 2026-12-01 14:00 | UVNC_UWExZ4 | You Just Fell Through the Ice. What Do You Do? [survive/paper] | 18 s | scheduled | - |
-| 2026-11-30 14:00 | l7W5leFiiWY | A Man in a Mask Hijacked TV and Was Never Caught [mystery/stick] | 17 s | not in report yet | - |
-| 2026-11-29 14:00 | XEWhNuxLCGE | Fake Cops Stole $500 Million of Art in 81 Minutes [money/paper] | 18 s | 180 | 74 |
-| 2026-11-28 14:00 | wV_7pmxG4vI | You're Being Pulled Out to Sea. What Do You Do? [survive/stick] | 18 s | 885 | 88 |
+| 2026-11-30 14:00 | l7W5leFiiWY | A Man in a Mask Hijacked TV and Was Never Caught [mystery/stick] | 17 s | 193 | 62 |
+| 2026-11-29 14:00 | XEWhNuxLCGE | Fake Cops Stole $500 Million of Art in 81 Minutes [money/paper] | 18 s | 217 | 71 |
+| 2026-11-28 14:00 | wV_7pmxG4vI | You're Being Pulled Out to Sea. What Do You Do? [survive/stick] | 18 s | 946 | 89 |
 | 2026-11-27 14:00 | RgTh0e38aOE | A Signal From Space Lasted 72 Seconds, Then Vanished [mystery/paper] | 18 s | 2 | 94 |
-| 2026-11-26 14:00 | fM5A70fp18g | Thieves Emptied a Vault With 10 Layers of Security [money/stick] | 17 s | 209 | 90 |
+| 2026-11-26 14:00 | fM5A70fp18g | Thieves Emptied a Vault With 10 Layers of Security [money/stick] | 17 s | 210 | 90 |
 | 2026-11-25 14:00 | reC2x4qwFlc | You Have About 18 Minutes Under the Snow [survive/paper] | 19 s | 395 | 86 |
 | 2026-11-24 14:00 | djo-iR9lMDQ | A Ship Was Found With All 10 People Gone [mystery/stick] | 17 s | 543 | 115 |
 | 2026-11-23 14:00 | CU-uj2TLDLw | He Sold Land in a Country That Didn't Exist [money/paper] | 18 s | 1071 | 89 |

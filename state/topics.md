@@ -7,7 +7,7 @@
 - [x] Max Headroom hijack (1987, Chicago): someone took over two TV stations' broadcasts; never caught
 - [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): Roanoke (1590): a whole colony vanished; the only clue was the word CROATOAN carved on a post
 - [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): Voynich manuscript: a 600-year-old book in a writing nobody can read
-- [ ] Dyatlov Pass (1959): nine hikers cut their tent open from inside and fled into the snow (be respectful: they died; mention the 2021 avalanche study)
+- [x] Dyatlov Pass (1959): nine hikers cut their tent open from inside and fled into the snow (be respectful: they died; mention the 2021 avalanche study)
 
 ## Lane 1: Would you survive?
 - [x] Buried in an avalanche: you have about 15 minutes before survival odds collapse (what rescuers say to do)
