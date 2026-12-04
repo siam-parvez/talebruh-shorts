@@ -13,7 +13,7 @@
 - [x] Buried in an avalanche: you have about 15 minutes before survival odds collapse (what rescuers say to do)
 - [x] Caught in a rip current: don't swim to shore, swim parallel (NOAA)
 - [x] Fell through ice: the 1-10-1 rule for cold water (1 min to control breathing, 10 min of movement, 1 hour)
-- [ ] Quicksand: you can't actually sink all the way (Nature 2005 study); how to get out
+- [x] Quicksand: you can't actually sink all the way (Nature 2005 study); how to get out
 - [ ] Lightning outside: why you should not shelter under a tree (NOAA)
 - [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): Lost at sea 438 days: Jose Salvador Alvarenga drifted across the Pacific (2012-14). Say "Al-vah-reng-ah"
 
