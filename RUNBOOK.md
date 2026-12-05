@@ -11,6 +11,12 @@ Channel: Tale Bruh (@talebruh), channel id UCnddd50d5qBJ30dbvWKID6A. English, US
 Zapier has two YouTube connections: before the first upload, GET `channels?part=id&mine=true` and check the id is the
 one above. If it is not, do not upload; log it.
 
+## PAUSE until 2026-12-17 (owner decision 2026-12-05)
+The owner's 22 drafts fill BOTH slots (02:00Z and 14:00Z) every day from 2026-12-06 to 2026-12-16 (see
+`state/published.md`). Runs on those days make NO new Short and upload nothing: do only step 6 (analytics) and
+step 7 (log a dated line in `state/run-log.md`, commit, push). Normal daily Shorts resume on 2026-12-17 at 14:00Z.
+Delete this section after 2026-12-16.
+
 ## Lanes and style test (owner decision 2026-11-22: "we need more views")
 Every Short stalls near 1k views even at ~90% APV, with 0 comments. For the next 2 weeks we test new topics and a
 second style. Pick by the publish date (UTC) of the Short you are making:

@@ -1,24 +1,47 @@
-# Published Shorts (views / APV % filled from Analytics; 2026-12-04 snapshot, last 28 days; a date without a time = 14:00 UTC)
+# Published Shorts (views / APV % filled from Analytics; 2026-12-05 snapshot, last 28 days; a date without a time = 14:00 UTC)
 
 | date | id | title | length | views | APV % |
 |---|---|---|---|---|---|
+| 2026-12-16 14:00 | KbJ6D3pdPj8 | A 600 Year Old Book Nobody Can Read [owner batch] | 19 s | scheduled | - |
+| 2026-12-16 02:00 | cGYfLKfawag | A Blast Flattened 80 Million Trees [owner batch] | 19 s | scheduled | - |
+| 2026-12-15 14:00 | 8e2pL8ellr8 | 48 Laws, Law 7: Edison Had a Team Behind His Patents [owner batch] | 16 s | scheduled | - |
+| 2026-12-15 02:00 | 19WtJO5TXXc | 100 Colonists Vanished and Left One Word [owner batch] | 19 s | scheduled | - |
+| 2026-12-14 14:00 | ysk_IIEyDwQ | The Army Gave Soldiers 4 Days Off for GTA 6 [owner batch] | 16 s | scheduled | - |
+| 2026-12-14 02:00 | il1e2SFTpPo | He Drifted Across the Pacific for 438 Days [owner batch] | 18 s | scheduled | - |
+| 2026-12-13 14:00 | ztHZwoI8Wno | 48 Laws, Law 6: Barnum Turned One Elephant Into a Fortune [owner batch] | 17 s | scheduled | - |
+| 2026-12-13 02:00 | zDAwBKrfr_o | A Pepsi Ad Offered a Fighter Jet [owner batch] | 19 s | scheduled | - |
+| 2026-12-12 14:00 | EIRHOLmJOnY | GTA 6 Tied the Highest Rated Game Ever [owner batch] | 17 s | scheduled | - |
+| 2026-12-12 02:00 | ueigWDWo3y4 | In This Arctic Town You Can't Be Buried [owner batch] | 19 s | scheduled | - |
+| 2026-12-11 14:00 | ku5ZqS9xsRo | 48 Laws, Law 5: Tylenol Spent 100 Million on Its Name [owner batch] | 18 s | scheduled | - |
+| 2026-12-11 02:00 | U6HzlKnLGz8 | He Paid 10,000 Bitcoin for Two Pizzas [owner batch] | 18 s | scheduled | - |
+| 2026-12-10 14:00 | ZTHpqTNAYHM | GTA 6 Trailer Leaked So Rockstar Dropped It Early [owner batch] | 18 s | scheduled | - |
+| 2026-12-10 02:00 | RvVqbBoR_ec | Meat Once Fell From a Clear Blue Sky [owner batch] | 19 s | scheduled | - |
+| 2026-12-09 14:00 | 56GSIDQC2Gc | 48 Laws, Law 4: Sparta Answered a King With One Word [owner batch] | 16 s | scheduled | - |
+| 2026-12-09 02:00 | yKHmpvo9vK8 | The Pirate Queen Who Retired Rich [owner batch] | 18 s | scheduled | - |
+| 2026-12-08 14:00 | Q9jzo2dpD44 | A Teen Leaked GTA 6 From a Hotel Room [owner batch] | 17 s | scheduled | - |
+| 2026-12-08 02:00 | ui3Gz-pFym8 | One Man May Have Stopped a Nuclear War [owner batch] | 19 s | scheduled | - |
+| 2026-12-07 14:00 | uUCbThUQfI4 | 48 Laws, Law 3: An Army of Balloons Fooled Germany [owner batch] | 19 s | scheduled | - |
+| 2026-12-07 02:00 | 5zg8HgWLBMY | The Mona Lisa Got Famous Because It Was Stolen [owner batch] | 19 s | scheduled | - |
+| 2026-12-06 14:00 | NhVaW3Jr2Is | GTA 5 Sold 230 Million Copies [owner batch] | 19 s | scheduled | - |
+| 2026-12-06 02:00 | Z7WJtmLmi1E | The Titanic's Baker Survived the Freezing Water [owner batch] | 18 s | scheduled | - |
+| 2026-12-05 14:00 | i8ziYgYPVIU | He Promised 50% Profit in 45 Days [money/paper] | 18 s | scheduled | - |
 | 2026-12-04 14:00 | x9XCOWQDYlA | You're Sinking in Quicksand. What Do You Do? [survive/stick] | 18 s | scheduled | - |
 | 2026-12-03 14:00 | -QrpVrCzpI0 | Nine Hikers Cut Their Tent Open From the Inside [mystery/paper] | 18 s | scheduled | - |
-| 2026-12-02 14:00 | VnIE1Pp2co8 | A Man Hijacked a Plane for $200,000, Then Jumped [money/stick] | 17 s | scheduled | - |
-| 2026-12-01 14:00 | UVNC_UWExZ4 | You Just Fell Through the Ice. What Do You Do? [survive/paper] | 18 s | 208 | 80 |
-| 2026-11-30 14:00 | l7W5leFiiWY | A Man in a Mask Hijacked TV and Was Never Caught [mystery/stick] | 17 s | 253 | 79 |
+| 2026-12-02 14:00 | VnIE1Pp2co8 | A Man Hijacked a Plane for $200,000, Then Jumped [money/stick] | 17 s | 1430 | 126 |
+| 2026-12-01 14:00 | UVNC_UWExZ4 | You Just Fell Through the Ice. What Do You Do? [survive/paper] | 18 s | 314 | 75 |
+| 2026-11-30 14:00 | l7W5leFiiWY | A Man in a Mask Hijacked TV and Was Never Caught [mystery/stick] | 17 s | 269 | 79 |
 | 2026-11-29 14:00 | XEWhNuxLCGE | Fake Cops Stole $500 Million of Art in 81 Minutes [money/paper] | 18 s | 242 | 72 |
-| 2026-11-28 14:00 | wV_7pmxG4vI | You're Being Pulled Out to Sea. What Do You Do? [survive/stick] | 18 s | 947 | 89 |
+| 2026-11-28 14:00 | wV_7pmxG4vI | You're Being Pulled Out to Sea. What Do You Do? [survive/stick] | 18 s | 948 | 89 |
 | 2026-11-27 14:00 | RgTh0e38aOE | A Signal From Space Lasted 72 Seconds, Then Vanished [mystery/paper] | 18 s | 2 | 94 |
 | 2026-11-26 14:00 | fM5A70fp18g | Thieves Emptied a Vault With 10 Layers of Security [money/stick] | 17 s | 210 | 90 |
 | 2026-11-25 14:00 | reC2x4qwFlc | You Have About 18 Minutes Under the Snow [survive/paper] | 19 s | 395 | 86 |
 | 2026-11-24 14:00 | djo-iR9lMDQ | A Ship Was Found With All 10 People Gone [mystery/stick] | 17 s | 543 | 115 |
 | 2026-11-23 14:00 | CU-uj2TLDLw | He Sold Land in a Country That Didn't Exist [money/paper] | 18 s | 1071 | 89 |
 | 2026-11-22 14:00 | CUZPnGxX4qc | Her Body Cooled to 57°F and She Survived | 18 s | 1392 | 80 |
-| 2026-11-21 14:00 | w4kgGB5NQeY | An Iron Rod Went Through His Head and He Lived | 17 s | 1223 | 82 |
+| 2026-11-21 14:00 | w4kgGB5NQeY | An Iron Rod Went Through His Head and He Lived | 17 s | 1224 | 82 |
 | 2026-11-20 02:00 | SdIcMztzgRM | Up to 400 People Danced and Couldn't Stop | 18 s | 201 | 83 |
-| 2026-11-20 14:00 | y1mDmwsCwdY | She Fell 2 Miles Into the Amazon and Walked Out | 19 s | 938 | 94 |
-| 2026-11-19 | hJA6CRwviqU | She Fell 33,000 Feet Without a Parachute | 18 s | 1060 | 85 |
+| 2026-11-20 14:00 | y1mDmwsCwdY | She Fell 2 Miles Into the Amazon and Walked Out | 19 s | 939 | 94 |
+| 2026-11-19 | hJA6CRwviqU | She Fell 33,000 Feet Without a Parachute | 18 s | 1062 | 85 |
 | 2026-11-18 | KT-VEbhny-s | This Chicken Lived 18 Months Without a Head | 16 s | 964 | 90 |
 | 2026-11-17 | x_A9aQBWRIY | He Was Struck by Lightning 7 Times | 15 s | 906 | 91 |
 | 2026-11-14 | sV49bbBBD6M | 48 Laws, Law 2: He Made His Best Friend Emperor | 33 s | 17 | 54 |
