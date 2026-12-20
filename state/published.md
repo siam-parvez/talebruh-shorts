@@ -1,14 +1,15 @@
-# Published Shorts (views / APV % filled from Analytics; 2026-12-19 snapshot, 28 days to 2026-12-18; rows before 2026-11-21 keep older numbers; a date without a time = 14:00 UTC)
+# Published Shorts (views from Analytics 2026-12-20 snapshot, 28 days to 2026-12-19; APV % from the 2026-12-19 snapshot; rows before 2026-11-21 keep older numbers; a date without a time = 14:00 UTC)
 
 | date | id | title | length | views | APV % |
 |---|---|---|---|---|---|
+| 2026-12-20 14:00 | Skf0Gm4mNMM | They Tunneled Into a Central Bank for 3 Tons of Cash [money/paper] | 18 s | scheduled | - |
 | 2026-12-19 14:00 | LNW080VXdO8 | Lightning Storm? Never Hide Under a Lone Tree [survive/paper] | 18 s | scheduled | - |
-| 2026-12-16 14:00 | KbJ6D3pdPj8 | A 600 Year Old Book Nobody Can Read [owner batch] | 19 s | 597 | 72 |
+| 2026-12-16 14:00 | KbJ6D3pdPj8 | A 600 Year Old Book Nobody Can Read [owner batch] | 19 s | 920 | 72 |
 | 2026-12-16 02:00 | cGYfLKfawag | A Blast Flattened 80 Million Trees [owner batch] | 19 s | 25 | 38 |
-| 2026-12-15 14:00 | 8e2pL8ellr8 | 48 Laws, Law 7: Edison Had a Team Behind His Patents [owner batch] | 16 s | 59 | 45 |
+| 2026-12-15 14:00 | 8e2pL8ellr8 | 48 Laws, Law 7: Edison Had a Team Behind His Patents [owner batch] | 16 s | 60 | 45 |
 | 2026-12-15 02:00 | 19WtJO5TXXc | 100 Colonists Vanished and Left One Word [owner batch] | 19 s | 68 | 72 |
 | 2026-12-14 14:00 | ysk_IIEyDwQ | The Army Gave Soldiers 4 Days Off for GTA 6 [owner batch] | 16 s | 52 | 35 |
-| 2026-12-14 02:00 | il1e2SFTpPo | He Drifted Across the Pacific for 438 Days [owner batch] | 18 s | 113 | 69 |
+| 2026-12-14 02:00 | il1e2SFTpPo | He Drifted Across the Pacific for 438 Days [owner batch] | 18 s | 112 | 69 |
 | 2026-12-13 14:00 | ztHZwoI8Wno | 48 Laws, Law 6: Barnum Turned One Elephant Into a Fortune [owner batch] | 17 s | 141 | 52 |
 | 2026-12-13 02:00 | zDAwBKrfr_o | A Pepsi Ad Offered a Fighter Jet [owner batch] | 19 s | 116 | 61 |
 | 2026-12-12 14:00 | EIRHOLmJOnY | GTA 6 Tied the Highest Rated Game Ever [owner batch] | 17 s | 960 | 85 |
@@ -39,9 +40,9 @@
 | 2026-11-24 14:00 | djo-iR9lMDQ | A Ship Was Found With All 10 People Gone [mystery/stick] | 17 s | 543 | 115 |
 | 2026-11-23 14:00 | CU-uj2TLDLw | He Sold Land in a Country That Didn't Exist [money/paper] | 18 s | 1071 | 89 |
 | 2026-11-22 14:00 | CUZPnGxX4qc | Her Body Cooled to 57°F and She Survived | 18 s | 1392 | 80 |
-| 2026-11-21 14:00 | w4kgGB5NQeY | An Iron Rod Went Through His Head and He Lived | 17 s | 1227 | 82 |
+| 2026-11-21 14:00 | w4kgGB5NQeY | An Iron Rod Went Through His Head and He Lived | 17 s | 79 | 82 |
 | 2026-11-20 02:00 | SdIcMztzgRM | Up to 400 People Danced and Couldn't Stop | 18 s | 201 | 83 |
-| 2026-11-20 14:00 | y1mDmwsCwdY | She Fell 2 Miles Into the Amazon and Walked Out | 19 s | 939 | 94 |
+| 2026-11-20 14:00 | y1mDmwsCwdY | She Fell 2 Miles Into the Amazon and Walked Out | 19 s | 14 | 94 |
 | 2026-11-19 | hJA6CRwviqU | She Fell 33,000 Feet Without a Parachute | 18 s | 1062 | 85 |
 | 2026-11-18 | KT-VEbhny-s | This Chicken Lived 18 Months Without a Head | 16 s | 964 | 90 |
 | 2026-11-17 | x_A9aQBWRIY | He Was Struck by Lightning 7 Times | 15 s | 906 | 91 |
@@ -61,7 +62,7 @@
 | 2026-11-13 | iXVQfMAksDU | He Survived BOTH Atomic Bombs | 29 s | 934 | 83 |
 | 2026-11-13 | aMI4BJT1ETk | The Statue That Arrived in 350 Pieces | 58 s | 897 | 63 |
 | 2026-11-11 | dmphEcszOcQ | America Bought Alaska for 2 Cents an Acre | 55 s | 528 | 131 |
-| 2026-11-10 | _Hc4wV6NZ4E | Why the World Celebrates February 21st | 58 s | 314 | 41 |
+| 2026-11-10 | _Hc4wV6NZ4E | Why the World Celebrates February 21st | 58 s | 20 | 41 |
 | 2026-11-09 | Oi6_tWsq4Fc | The Great Moon Hoax | 45 s | 6 | 40 |
 | 2026-11-09 | AMoDO80uZVw | One Poet, Two National Anthems | 51 s | 1281 | 60 |
 | 2026-11-09 | 2GWA81KSfHM | The Man Who Sold the Eiffel Tower | 50 s | 1149 | 59 |
