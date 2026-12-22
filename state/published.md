@@ -1,12 +1,13 @@
-# Published Shorts (views from Analytics 2026-12-20 snapshot, 28 days to 2026-12-19; APV % from the 2026-12-19 snapshot; rows before 2026-11-21 keep older numbers; a date without a time = 14:00 UTC)
+# Published Shorts (views and APV % from Analytics 2026-12-22 snapshot, 28 days 2026-11-24..2026-12-21; rows not in that report keep older numbers; a date without a time = 14:00 UTC)
 
 | date | id | title | length | views | APV % |
 |---|---|---|---|---|---|
+| 2026-12-22 14:00 | mYG3AyX8aMA | Six Inches of Flood Water Can Knock You Down [survive/paper] | 18 s | scheduled | - |
 | 2026-12-20 14:00 | Skf0Gm4mNMM | They Tunneled Into a Central Bank for 3 Tons of Cash [money/paper] | 18 s | scheduled | - |
-| 2026-12-19 14:00 | LNW080VXdO8 | Lightning Storm? Never Hide Under a Lone Tree [survive/paper] | 18 s | scheduled | - |
-| 2026-12-16 14:00 | KbJ6D3pdPj8 | A 600 Year Old Book Nobody Can Read [owner batch] | 19 s | 920 | 72 |
+| 2026-12-19 14:00 | LNW080VXdO8 | Lightning Storm? Never Hide Under a Lone Tree [survive/paper] | 18 s | 139 | 57 |
+| 2026-12-16 14:00 | KbJ6D3pdPj8 | A 600 Year Old Book Nobody Can Read [owner batch] | 19 s | 921 | 77 |
 | 2026-12-16 02:00 | cGYfLKfawag | A Blast Flattened 80 Million Trees [owner batch] | 19 s | 25 | 38 |
-| 2026-12-15 14:00 | 8e2pL8ellr8 | 48 Laws, Law 7: Edison Had a Team Behind His Patents [owner batch] | 16 s | 60 | 45 |
+| 2026-12-15 14:00 | 8e2pL8ellr8 | 48 Laws, Law 7: Edison Had a Team Behind His Patents [owner batch] | 16 s | 61 | 54 |
 | 2026-12-15 02:00 | 19WtJO5TXXc | 100 Colonists Vanished and Left One Word [owner batch] | 19 s | 68 | 72 |
 | 2026-12-14 14:00 | ysk_IIEyDwQ | The Army Gave Soldiers 4 Days Off for GTA 6 [owner batch] | 16 s | 52 | 35 |
 | 2026-12-14 02:00 | il1e2SFTpPo | He Drifted Across the Pacific for 438 Days [owner batch] | 18 s | 112 | 69 |
@@ -20,7 +21,7 @@
 | 2026-12-10 02:00 | RvVqbBoR_ec | Meat Once Fell From a Clear Blue Sky [owner batch] | 19 s | 128 | 60 |
 | 2026-12-09 14:00 | 56GSIDQC2Gc | 48 Laws, Law 4: Sparta Answered a King With One Word [owner batch] | 16 s | 85 | 55 |
 | 2026-12-09 02:00 | yKHmpvo9vK8 | The Pirate Queen Who Retired Rich [owner batch] | 18 s | 118 | 70 |
-| 2026-12-08 14:00 | Q9jzo2dpD44 | A Teen Leaked GTA 6 From a Hotel Room [owner batch] | 17 s | 1412 | 98 |
+| 2026-12-08 14:00 | Q9jzo2dpD44 | A Teen Leaked GTA 6 From a Hotel Room [owner batch] | 17 s | 1413 | 98 |
 | 2026-12-08 02:00 | ui3Gz-pFym8 | One Man May Have Stopped a Nuclear War [owner batch] | 19 s | 142 | 107 |
 | 2026-12-07 14:00 | uUCbThUQfI4 | 48 Laws, Law 3: An Army of Balloons Fooled Germany [owner batch] | 19 s | 42 | 51 |
 | 2026-12-07 02:00 | 5zg8HgWLBMY | The Mona Lisa Got Famous Because It Was Stolen [owner batch] | 19 s | 4 | 116 |
@@ -37,10 +38,10 @@
 | 2026-11-27 14:00 | RgTh0e38aOE | A Signal From Space Lasted 72 Seconds, Then Vanished [mystery/paper] | 18 s | 2 | 94 |
 | 2026-11-26 14:00 | fM5A70fp18g | Thieves Emptied a Vault With 10 Layers of Security [money/stick] | 17 s | 212 | 90 |
 | 2026-11-25 14:00 | reC2x4qwFlc | You Have About 18 Minutes Under the Snow [survive/paper] | 19 s | 395 | 86 |
-| 2026-11-24 14:00 | djo-iR9lMDQ | A Ship Was Found With All 10 People Gone [mystery/stick] | 17 s | 543 | 115 |
-| 2026-11-23 14:00 | CU-uj2TLDLw | He Sold Land in a Country That Didn't Exist [money/paper] | 18 s | 1071 | 89 |
+| 2026-11-24 14:00 | djo-iR9lMDQ | A Ship Was Found With All 10 People Gone [mystery/stick] | 17 s | 540 | 114 |
+| 2026-11-23 14:00 | CU-uj2TLDLw | He Sold Land in a Country That Didn't Exist [money/paper] | 18 s | 101 | 66 |
 | 2026-11-22 14:00 | CUZPnGxX4qc | Her Body Cooled to 57°F and She Survived | 18 s | 1392 | 80 |
-| 2026-11-21 14:00 | w4kgGB5NQeY | An Iron Rod Went Through His Head and He Lived | 17 s | 79 | 82 |
+| 2026-11-21 14:00 | w4kgGB5NQeY | An Iron Rod Went Through His Head and He Lived | 17 s | 20 | 90 |
 | 2026-11-20 02:00 | SdIcMztzgRM | Up to 400 People Danced and Couldn't Stop | 18 s | 201 | 83 |
 | 2026-11-20 14:00 | y1mDmwsCwdY | She Fell 2 Miles Into the Amazon and Walked Out | 19 s | 14 | 94 |
 | 2026-11-19 | hJA6CRwviqU | She Fell 33,000 Feet Without a Parachute | 18 s | 1062 | 85 |
@@ -62,9 +63,9 @@
 | 2026-11-13 | iXVQfMAksDU | He Survived BOTH Atomic Bombs | 29 s | 934 | 83 |
 | 2026-11-13 | aMI4BJT1ETk | The Statue That Arrived in 350 Pieces | 58 s | 897 | 63 |
 | 2026-11-11 | dmphEcszOcQ | America Bought Alaska for 2 Cents an Acre | 55 s | 528 | 131 |
-| 2026-11-10 | _Hc4wV6NZ4E | Why the World Celebrates February 21st | 58 s | 20 | 41 |
+| 2026-11-10 | _Hc4wV6NZ4E | Why the World Celebrates February 21st | 58 s | 22 | 29 |
 | 2026-11-09 | Oi6_tWsq4Fc | The Great Moon Hoax | 45 s | 6 | 40 |
-| 2026-11-09 | AMoDO80uZVw | One Poet, Two National Anthems | 51 s | 1281 | 60 |
+| 2026-11-09 | AMoDO80uZVw | One Poet, Two National Anthems | 51 s | 8 | 18 |
 | 2026-11-09 | 2GWA81KSfHM | The Man Who Sold the Eiffel Tower | 50 s | 1149 | 59 |
 | 2026-11-09 | zQk16Gvwjus | The Storm That Helped Make Bangladesh | 53 s | 1294 | 66 |
 | 2026-11-06 | 7Y1dQrR2g3E | The Lighthouse That Went Dark | 42 s | 4 | 0 |

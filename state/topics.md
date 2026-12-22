@@ -16,6 +16,11 @@
 - [x] Quicksand: you can't actually sink all the way (Nature 2005 study); how to get out
 - [x] Lightning outside: why you should not shelter under a tree (NOAA)
 - [x] reserved 2026-11-30 (owner manual batch, render-only, not yet published): Lost at sea 438 days: Jose Salvador Alvarenga drifted across the Pacific (2012-14). Say "Al-vah-reng-ah"
+- [x] Flash flood: 6 inches of fast water knocks you down, 12 can float a car, 24 picks up a truck; nearly half of flash flood deaths are vehicle-related (NWS + NOAA JetStream) (published 2026-12-22)
+- [ ] House fire: you may have only about two minutes to get out once the smoke alarm sounds (Red Cross); get low, get out, stay out
+- [ ] Earthquake: drop, cover, hold on; don't run outside or stand in a doorway (Red Cross / ShakeOut / USGS)
+- [ ] Tornado: get to the lowest floor, interior room; never shelter under a highway overpass (NOAA/NWS)
+- [ ] Bear encounter: brown/grizzly that attacks -> play dead; black bear -> fight back (NPS)
 
 ## Lane 2: Money / scams / heists
 - [x] Gregor MacGregor sold land in a country that did not exist (Poyais, 1820s)
